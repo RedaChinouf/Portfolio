@@ -1,0 +1,168 @@
+.my-a {
+    color: red;
+    font-size: 40px;
+}
+
+p {
+    color: purple;
+}
+
+/* Background - Color, Image, Repeat */
+.Color {
+    background-color: red;
+    background-color: rgb(255 0 0 /50%);
+    background-color: #00FF00;
+}
+
+.image {
+    background-image: url(../cup\ case.png);
+    /* repeat-x (lighn) / repeat-y (colon) / repeat  */
+    background-repeat: no-repeat;
+    /* Background - Attachment, Position, Size */
+    /* background-attachment: scroll; (move with scrol) */
+    /* background-attachment: fixed; (fixed with scroll)*/
+    /* background-position: center top - centre botton - centre centre / right ... / left ... */
+    /* background-position: 30px 0px */
+    /* background-position: 100% 100%; */
+    background-position: center top;
+    /* background-size: cover; */
+    background-size: contain;
+}
+
+/* Padding */
+.padding {
+    /* كود مختصر */
+    background: #00FF00;
+    /* top right botton left */
+    /* 10px 10px 10px 10px */
+    /* padding: 10px; كود مختصر */
+
+    /* top right botton left */
+    /* 10px 20px 10px 20px */
+    /* padding: 10px 20px; */
+
+    /* top right botton left */
+    /* 10px 20px 15px 20px */
+    /* padding: 10px 20px 15px ; */
+
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+    /* Margin هوامش */
+    /* margin: 10px 10px 10px 10px ; (you can modifie)*/
+    width: 80%;
+    margin: auto;
+
+    /* border */
+    /* border: 10px solid red; (Shortcut)*/
+    border-color: red yellow black blue;
+    border-style: solid;
+    border-width: 10px 20px;
+    /* If you forget one of this three border type border not work */
+
+    /* outline */
+    outline: 5px dashed blue;
+    /* you can't changed right top botton left */
+}
+
+/* Display - Block, Inline Block, Inline */
+/*
+        Block
+        
+            Take Full width If No width
+            Add Line Break
+            Respect Padding, Margin, Width, Height
+
+        Inline
+
+            Do Not Respect Width, Height
+            Respect Padding And Margin [Just Left +Right]
+            Do Not Add Lie Break
+            Allow Elements B efore and After It
+
+        Inline-Block
+
+            Allow Elements Before And After It
+            Respect Padding, Margin, Width, Height
+            
+    */
+span {
+    background-color: bisque;
+    padding: 10px;
+    margin: 10px;
+    width: 150px;
+    display: inline-block;
+    /* display : switsh a auther type */
+}
+
+.project1 {
+    /* display: none; */
+    visibility: hidden;
+    /* diffrence is place of texet */
+}
+
+/* Grouping Multiple Selectors */
+.one {
+    border-bottom: 2px solid rgb(83, 78, 187);
+}
+
+.two {
+    border-bottom: 2px solid rgb(18, 158, 69);
+}
+
+.three {
+    border-bottom: 2px solid rgb(51, 7, 79);
+}
+
+/* Grouping */
+.one,
+.two,
+.three {
+    padding: 15px;
+    margin: 10px;
+    background-color: rgb(164, 140, 140);
+}
+
+/* Nesting */
+div .special {
+    color: rgb(255, 255, 255);
+    background-color: #0000FF;
+    margin: 10px 30px;
+    padding: 20px;
+    display: inline-block;
+}
+
+/* Dimensions - Width And Height */
+.dim {
+    background-color: #00FF00;
+    max-width: 400px;
+    min-width: 200px;
+    min-height: 100px;
+    max-height: 200px;
+    width: fit-content;
+}
+
+/* Overflow - Overflow-X And Overflow-Y */
+.test {
+    background-color: bisque;
+    margin: 10px 30px;
+    padding: 20px;
+    display: inline-block;
+    max-width: 400px;
+    min-width: 200px;
+    min-height: 100px;
+    max-height: 200px;
+    overflow: auto;
+}
+
+.navbar-header {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #5a5a5a;
+    box-sizing: border-box;
+    font-family: 'Titillium Web', sans-serif;
+}

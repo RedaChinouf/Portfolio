@@ -1,0 +1,39 @@
+/* Start Variables */
+:root {
+    --main-color: rgb(8, 8, 126);
+    --secondary-color: rgb(220, 204, 19);
+}
+/* End Variables */
+/* Star Gloable Rules */
+* {
+    --webkit-box-sizing : border-box;
+    --moz-box-sizing : border-box;
+    box-sizing: border-box
+}
+body {
+    font-family: "Work Sans", sans-serif;
+}
+/* End Gloable Rules */
+.header {
+    padding: 20px;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+.header .container img {
+    width: 100px;
+}
+/* Log in */
+.log-in {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f6F6F6;
+}
+.log-in .input-box i {
+    
+}

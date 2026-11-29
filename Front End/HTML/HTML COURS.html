@@ -1,0 +1,467 @@
+<!--Syntax-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Meta is Interpuit  -->
+    <!-- This is for langue -->
+    <meta charset="USF.8" />
+    <!--Title-->
+    <title>Test</title>
+    <!-- This is for descreption -->
+    <meta name="descreption" content="The webcite for learing HTML" />
+    <!-- This is for Tags -->
+    <meta name="keywords" content="HTML,Css">
+    <!-- This for refresh webcite 
+         <meta http-equiv="refresh" content="3">
+         -->
+</head>
+
+<body>
+    <!-- Big write for big title -->
+    <h1>Filere</h1>
+    <!-- Small than h1 -->
+    <h2>Semestre</h2>
+    <h3>Module</h3>
+    <h4>Cours</h4>
+    <h5>Tds</h5>
+    <h6>Exmens</h6>
+    <!-- This is for lign -->
+    <hr />
+
+    <!-- This is for retuen a lign   -->
+    <br />
+
+    <!-- p => This is paraghraphe --><!-- paraghraphe in scend lign -->
+    <p>I build this web for learing HTML</p>
+    <p>I build this web for learing HTML</p>
+    <p>I build this web for learing HTML</p>
+    <p hidden>I build this web for learing HTML</p>
+    <!-- This is attripuit 
+     <img src="" alt="">
+     <audio src=""></audio>
+     <video src=""></video>
+     <a href=""></a>        -->
+
+    <!-- Formating Element -->
+    <!-- 
+        b => bold 
+        strong => bold <= importnt test
+        i => Italic
+        em => emphasized
+        mark => highlight
+        u => underline
+        small => Smaller text
+        del => Deleted Text
+        sub => Subscript
+        sup => Superscript
+    -->
+    <p><b>HTML</b>is one of programing langue </p>
+    <p><b>HTML</b> is for <strong>Front end</strong></p>
+    <p><i>HTML</i> is for <em>Front end</em></p>
+    <p><mark>HTML</mark> is for <mark>Front end</mark></p>
+    <p><u>HTML</u> is for <em>Front end</em></p>
+    <p><del>HTML</del> Css and HTML is for <small>Front end</small></p>
+    H<sup>2</sup>O
+    <br />
+    2<sub>2</sub>
+
+    <!-- Links: Anchor Tag -->
+    <!-- 
+        title => 
+        target = "_blank" => This tool for open link in a other page
+        <a href="reda.sa">Contact Me</a> => Email
+     -->
+    <a href="https://www.youtube.com/watch?v=LwaUV2Srd6E&t=2s" title="Go to youtube" target="_blank">youtube</a>
+    <a href="reda.sa">Contact Me</a>
+    
+    <!-- Image And Deal With Paths -->
+    <!-- src => main source and alt => main alternet بديل -->
+
+    <img src="https://images.pexels.com/photos/1323550/pexels-photo-1323550.jpeg?_gl=1*1dmsm87*_ga*MTE2MzMxMDEzNy4xNzU1NjIyMjY0*_ga_8JE65Q40S6*czE3NTU2MjIyNjMkbzEkZzEkdDE3NTU2MjIyNzMkajUwJGwwJGgw"
+        alt="" width="500px">
+
+    <!-- Two point + / for return a bureau -->
+    <img src="../KDP/best semer boock just example.png" alt="Not fond" width="500px">
+    <img src="../KDP/best semer boock just example.png" alt="Not fond">
+    <img src="best semer boock just example.png" alt="Not fond">
+
+    <!-- Lists -->
+    <!-- 
+        ul => Unorderd List
+        li => List Item
+        ol => Ordered List
+        dl => Description List
+        dt => Term
+        dd => Description Term
+    -->
+    <ul>
+        <li>Cours 1</li>
+        <li>Cours 2</li>
+        <li>
+            Cours 3
+            <ul>
+                <li>Chp 1</li>
+                <li>Chp 2</li>
+                <li>Chp 3</li>
+            </ul>
+        </li>
+    </ul>
+    <!-- Separator -->
+    <ol>
+        <li value="0">TD1</li>
+        <li>TD2</li>
+        <li>
+            TD3
+            <!-- reversed is switch place , star => First -->
+            <ol start="4" reversed type="A">
+                <li>Ex1</li>
+                <li>Ex2</li>
+                <li>Ex3</li>
+            </ol>
+        </li>
+    </ol>
+    <!-- Separator -->
+    <dl>
+        <dt>TD2</dt>
+        <dd>This is a series of exercice</dd>
+    </dl>
+
+    <!-- Table  -->
+    <!--
+         table => من اجل عرض البيانات
+         thead
+         tbody
+         tfoot
+         tr => Tbale Row
+         td => Table Date Cell
+         th => Table Header Cell 
+     -->
+    <!-- Exmple : -->
+    <table border="1">
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Reda</td>
+                <td>Chinouf</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Reda</td>
+                <td>Chinouf</td>
+                <td>20</td>
+            </tr>
+        </tbody>
+        <!-- colspan="2"  => 2 Bloks in one
+         cellpading => wghit and hight for blocks -->
+        <tfoot>
+            <tr>
+                <td colspan="2">Totale</td>
+                <td>40</td>
+            </tr>
+        </tfoot>
+    </table>
+    <!-- span => Make the word isolated so that for use Css  -->
+    <p>Reda chinouf studying in <span>FSO</span></p>
+
+    <!-- Div And How To Use It -->
+    <!-- 
+    div => Like Structre in C
+  -->
+    <!-- example -->
+    <div class="Algebre 1">
+        <h3>Cours</h3>
+        <p>This cours by prof """""</p>
+        <span>0,2$</span>
+    </div>
+
+    <hr>
+
+    <div class="Analyse 1">
+        <h3>Cours</h3>
+        <p>This cours by prof """""</p>
+        <span>0,2$</span>
+    </div>
+    <!-- HTML Entities -->
+    <!-- Search in google for HTML entities list  -->
+    <p>&lt;p&gt;</p>
+    <p>&lAarr;</p>
+    ...
+    <!-- Semantic Element -->
+    <!--
+     <header></header> 
+    <nav></nav> => Navigation
+    <main></main> 
+    <article></article> 
+    <section></section> => المحتوى
+    <footer></footer>
+    <aside></aside>
+       -->
+    <!-- Exemple -->
+    <img src="../Semantic Element.png" alt="" width="500px">
+
+    <!-- Layout: With Div And Classes -->
+    <!-- Exemple -->
+    <div class="header">
+        <h2>InfoApp</h2>
+        <ul>
+            <li>Home</li>
+            <li>about</li>
+            <li>Contact Us</li>
+        </ul>
+    </div>
+    <hr>
+    <div class="Navigation">
+        <ul>
+            <li>Cours</li>
+            <li>TD</li>
+            <li>Examen</li>
+        </ul>
+    </div>
+    <hr>
+    <div class="content">
+        Content
+    </div>
+    <div class="sidebar">
+        Sidebar
+    </div>
+    <hr>
+    <div class="footer">
+        Footer
+    </div>
+    <!-- Layout: With Semantic Element -->
+    <!-- Exemple -->
+    <header>
+        <h2>InfoApp</h2>
+        <ul>
+            <li>Home</li>
+            <li>about</li>
+            <li>Contact Us</li>
+        </ul>
+    </header>
+
+    <hr>
+
+    <nav>
+        <ul>
+            <li>Cours</li>
+            <li>TD</li>
+            <li>Examen</li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <section>
+        Content
+        <figure>
+            <img src="../Semantic Element.png" alt="" width="500px">
+            <figcaption>Semantic Element</figcaption>
+        </figure>
+    </section>
+
+    <article>
+        Article
+    </article>
+
+    <aside>
+        Sidebar
+    </aside>
+
+    <hr>
+
+    <footer>
+        Footer
+    </footer>
+
+    <!-- Audio -->
+    <!-- type => main chose best type -->
+    <!-- Sum class (autoplay) (loop (infinitie)) (muted) -->
+    <audio  controls loop>
+        <source src="../t-rex-roar.mp3" type="audio/mpeg">
+        <source src="../t-rex-roar.ogg" type="audio/ogg">
+        Your Browser does not Support audio Tags
+    </audio>
+
+    <!-- Video -->
+    <!--
+        Class :
+        => poster <= this toll show you first img befor video
+        => track => Like Traduction or help 
+       -->
+    <video width="500px" height="400px" controls poster="../Semantic Element.png">
+        <source src="../855289-hd_1920_1080_25fps.mp4" type="video/mp4">
+        <source src="../855289-hd_1920_1080_25fps.ogg" type="video/ogg">
+        Your Browser does not Support audio Tags
+        <track>
+        <source src="my_vd.vtt" kind="subtitles" srclang="en" label="English">
+        </track>
+    </video>
+    <br>
+
+    <!-- Form -->
+    <!-- Input Type And Label -->
+    <!-- Placeholder And Value -->
+    <!-- Action, Name And Method -->
+    <!-- 
+    method="post"
+    method="get"
+    action="File for Back end"
+       -->
+    <!-- Hidden, Reset, Color, Range And Num -->
+    <!-- Readonly, Disabled And Autofocus -->
+    <form action="test.py" method="get">
+        <div>
+            <input type="text" value="Reda" readonly>
+            <input type="text" required placeholder="Name" disabled>
+        </div>
+        <br>
+        <div>
+            <label>Enter_Module</label>
+            <input type="text" required>
+        </div>
+        <br>
+        <div>
+            <label>Pasword</label>
+            <input type="password" required minlength="5" maxlength="12">
+        </div>
+        <br>
+        <div>
+            <input type="email" required placeholder="reda@gmail.com">
+        </div>
+        <br>
+        <div>
+            <label>Color</label>
+            <input type="color" name="Color">
+        </div>
+        <br>
+        <div>
+            <label>Range</label>
+            <input type="range" min="1" max="10" step="1" value="10">
+        </div>
+        <br>
+        <div>
+            <label>Modules</label>
+            <input type="number" min="1" max="7" step="1" value="1">
+        </div>
+        <br>
+        <input type="submit" value="Enter">
+        <br>
+        <!-- Radio And Checkbox -->
+        <div>
+            <input id="s1" type="radio" name="os" value="S1" checked>
+            <label for="s1">S1</label>
+        </div>
+        <div>
+            <input id="s2" type="radio" name="os" value="S2">
+            <label for="s2">S2</label>
+        </div>
+        <hr>
+        <div>
+            <input id="s3" type="checkbox" name="os" value="S3">
+            <label for="s3">S3</label>
+        </div>
+        <div>
+            <input type="checkbox" id="s4" name="os" value="S4">
+            <label for="s4">S4</label>
+        </div>
+        <br>
+        <!-- Select And Textarea -->
+        <label for="Md">Modules</label>
+        <select name="module" id="Md">
+            <optgroup label="Anlyse">
+                <option value="1">Cour1</option>
+                <option value="2" selected>Cour2</option>
+                <option value="3">Cour3</option>
+            </optgroup>
+            <optgroup label="Algebre">
+                <option value="4">Cour1</option>
+                <option value="5">Cour2</option>
+                <option value="6">Cour3</option>
+            </optgroup>
+        </select>
+        <hr>
+        <textarea name="subject" placeholder="Write" cols="50" rows="30"></textarea>
+        <br>
+        <!-- File, Search, Url And Time -->
+        <label>Upload</label>
+        <input type="file">
+        <hr>
+
+        <label>Search</label>
+        <input type="search">
+        <hr>
+
+        <label>URL</label>
+        <input type="url">
+        <hr>
+
+        <label>Date</label>
+        <input type="date">
+        <hr>
+
+        <label>Month</label>
+        <input type="month">
+        <hr>
+
+        <label>Time</label>
+        <!-- (novalidate) for testing and (target = _blank) -->
+        <input type="time" novalidate>
+        <hr>
+        <!-- DataList, NoValidate And Target -->
+        <input list="Mod" name="Modules">
+        <datalist id="Mod">
+            <option value="Anlyse"></option>
+            <option value="Algebre"></option>
+            <option value="C"></option>
+            <option value="Algorithme"></option>
+            <option value="Electronique"></option>
+            <option value="Soft skill"></option>
+            <option value="Langue etrange"></option>
+        </datalist>
+        <hr>
+        <!-- Q, BlockQuoto, Wbr, Button And Bdi -->
+        <q>life is small</q>
+        <blockquote>Life is small</blockquote>
+        <button>Click</button>
+        <q>سلامwelcom</q>
+        <br>
+        <q>welcom<bdi>سلام</bdi></q> <!--isloated-->
+        <hr>
+        <!-- iFrame, Pre And Code -->
+        <code>
+            int x;
+            float y=13;
+            printf("Enter a nomber");
+            scanf("%d",&x)
+         </code>
+        <!-- Diffrence -->
+        <pre>
+         <code>
+            int x;
+            float y=13;
+            printf("Enter a nomber");
+            scanf("%d",&x)
+         </code>
+        </pre>
+        <!-- <iframe src="" width="" height=""></iframe>       <=== This for upload a webcite in your page -->
+        <hr>
+        <!-- Accessibility Intro --> <!-- live screan -->
+        <!-- Aria And Screen Readers -->
+        <hr>
+        <input type="submit" value="Save">
+        <input type="reset" value="Reset">
+
+
+    </form>
+
+
+</body>
+
+</html>
